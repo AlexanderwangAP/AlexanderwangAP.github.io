@@ -1,58 +1,224 @@
 ---
 permalink: /
 title: ""
-excerpt: ""
-author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
+excerpt: "A personal space for research, projects, writing, and ideas."
+author_profile: false
+classes: wide
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+<div class="portfolio-shell">
 
-<span class='anchor' id='about-me'></span>
+  <section class="portfolio-hero" id="about" aria-labelledby="portfolio-title">
+    <div class="portfolio-hero__copy">
+      <h1 id="portfolio-title">Hi, I'm <span>Alexander</span>.</h1>
+      <p class="portfolio-role">Student <span>·</span> Builder <span>·</span> Organizer</p>
+      <p class="portfolio-intro">I'm a 10th-grade AP student at Chengdu Foreign Language School. I grew up in Beijing and moved to Chengdu for high school when my family relocated. I build tools for my school community, and I work on projects that use data and AI to turn unclear questions into something a team can actually examine.</p>
+      <div class="portfolio-actions">
+        <a class="portfolio-button portfolio-button--primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="portfolio-tags" aria-label="Areas of interest">
+        <span>AI</span>
+        <span>Question design</span>
+        <span>Quantitative finance</span>
+        <span>Student leadership</span>
+      </div>
+    </div>
+    <div class="portfolio-hero__visual">
+      <figure class="portfolio-portrait">
+        <img src="{{ '/images/portrait.jpg' | relative_url }}" width="1010" height="1023" alt="Wang Yue">
+      </figure>
+      <p>Wang Yue · 王越</p>
+    </div>
+  </section>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
+  <section class="portfolio-section portfolio-about" aria-labelledby="about-heading">
+    <div class="portfolio-section__heading">
+      <p class="portfolio-eyebrow">01 / THE PERSON</p>
+      <h2 id="about-heading">A little about me</h2>
+    </div>
+    <div class="portfolio-about__body">
+      <p class="portfolio-lede">I'm a student interested in the intersection of <strong>AI, data, and systems that help people work together</strong>, with a longer-term interest in quantitative finance and computer science.</p>
+      <p>I'm from Beijing and completed elementary and middle school there. I came to Chengdu for high school after my father was transferred here for work, and I'm now a 10th-grade student in the AP program at Chengdu Foreign Language School (成都外国语学校). This year I'm taking AP Precalculus, Microeconomics, Physics 1, and Computer Science A, along with TOEFL preparation courses.</p>
+      <p>As minister of the Student Union's Clubs &amp; Activities Department for 2026–2027, I care about how a campus organization actually runs—not just how it looks on a poster. That work led me to build Club Archive, the clubs section of our student union site, where we introduce clubs, showcase their activities, and share announcements. The same questions about clarity and structure also show up in my team projects in education and sports data. I hope to study in the United States, exploring both quantitative finance and computer science.</p>
+      <div class="portfolio-focus-grid">
+        <article>
+          <span class="portfolio-card__eyebrow">CURRENTLY EXPLORING</span>
+          <h3>Quantitative finance and computer science</h3>
+          <p>I want to understand how mathematics, programming, and markets fit together, and I am exploring undergraduate study in the United States along both a finance path and a computer science path. This is a direction I'm working toward, not a credential I already have.</p>
+        </article>
+        <article>
+          <span class="portfolio-card__eyebrow">CURRENTLY BUILDING</span>
+          <h3>School systems, and clearer questions</h3>
+          <p>I built Club Archive for my school's clubs and am waiting on official deployment. With teammates, I am also developing Logios, a CTB project that helps turn a vague question into one that is clearer and easier to examine. I maintain a personal knowledge wiki along the way.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
+  <section class="portfolio-ai-panel" aria-labelledby="ai-heading">
+    <div class="portfolio-ai-panel__stage">
+      <div class="portfolio-ai-panel__media">
+        <img src="{{ '/images/alexander-logo.png' | relative_url }}" width="1024" height="1024" alt="Alexander wordmark">
+      </div>
+      <div class="portfolio-ai-panel__copy">
+        <p class="portfolio-eyebrow">INTEREST · AI</p>
+        <h2 id="ai-heading">An interest in AI</h2>
+        <p>I use data and AI to turn unclear questions into something a team can actually examine. That curiosity runs through the school tools and team projects below. I'm a student exploring this direction, not a researcher presenting formal results.</p>
+      </div>
+    </div>
+  </section>
 
+<script>
+(function () {
+  var panel = document.querySelector(".portfolio-ai-panel");
+  if (!panel) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (!("IntersectionObserver" in window)) return;
 
-# 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+  panel.classList.add("js-reveal");
 
-# 📝 Publications 
+  try {
+    var observer = new IntersectionObserver(function (entries) {
+      for (var i = 0; i < entries.length; i++) {
+        if (entries[i].isIntersecting) {
+          panel.classList.add("is-revealed");
+          observer.disconnect();
+          break;
+        }
+      }
+    }, { threshold: 0.22, rootMargin: "0px 0px -8% 0px" });
+    observer.observe(panel);
+  } catch (err) {
+    panel.classList.remove("js-reveal");
+  }
+})();
+</script>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+  <section class="portfolio-section" id="projects" aria-labelledby="projects-heading">
+    <div class="portfolio-section__heading">
+      <p class="portfolio-eyebrow">02 / SELECTED WORK</p>
+      <h2 id="projects-heading">Projects</h2>
+      <p class="portfolio-section__description">A selection of things I have built or am currently working on with teammates.</p>
+    </div>
+    <div class="portfolio-card-grid">
 
-[Deep Residual Learning for Image Recognition](https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf)
+      <article class="portfolio-project-card">
+        <div class="portfolio-project-card__art portfolio-art--sand"><span>01</span><b>BUILD</b></div>
+        <div class="portfolio-project-card__body">
+          <p class="portfolio-card__eyebrow">SCHOOL SYSTEMS · 2026</p>
+          <h3>Club Archive</h3>
+          <p>Club Archive is the clubs section of our student union website. It introduces each club, showcases activities, and publishes announcements, while also helping the Clubs &amp; Activities Department keep internal records and assessments in one place, with role-based access so private records stay off the public pages. I designed and built the system; official deployment to the school's cloud server is still in progress.</p>
+          <div class="portfolio-card__meta"><span>School operations</span><span>Lead builder</span></div>
+        </div>
+      </article>
 
-**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun
+      <article class="portfolio-project-card">
+        <div class="portfolio-project-card__art portfolio-art--blue"><span>02</span><b>BUILD</b></div>
+        <div class="portfolio-project-card__body">
+          <p class="portfolio-card__eyebrow">CTB INNOVATION PROJECT · 2026–2027 · IN PROGRESS</p>
+          <h3>Logios</h3>
+          <p>Logios is a CTB 2026–2027 Senior innovation project. It helps unpack a student's vague question, make the real point clear enough for others to understand, and look for the underlying cause—rather than jumping straight to an answer. I am working on it with a small team; the direction is still being refined, and this is ongoing work, not a published paper or an award.</p>
+          <div class="portfolio-card__meta"><span>Education / question design</span><span>Team project</span></div>
+        </div>
+      </article>
 
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+      <article class="portfolio-project-card">
+        <div class="portfolio-project-card__art portfolio-art--lilac"><span>03</span><b>RESEARCH</b></div>
+        <div class="portfolio-project-card__body">
+          <p class="portfolio-card__eyebrow">KAGGLE COMPETITION · 2026–2027 · IN PROGRESS</p>
+          <h3>NFL Big Data Bowl 2027</h3>
+          <p>With teammates, I am participating in Kaggle's NFL Big Data Bowl 2027, analyzing player tracking data. The work is in progress and the official writeup is still being prepared, so I am not posting methods or results here yet. I will share a public summary after the team is ready to do so.</p>
+          <div class="portfolio-card__meta"><span>Sports data</span><span>Team member</span></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="portfolio-section" id="writing" aria-labelledby="writing-heading">
+    <div class="portfolio-section__heading">
+      <p class="portfolio-eyebrow">03 / IDEAS IN WRITING</p>
+      <h2 id="writing-heading">Writing &amp; Research</h2>
+      <p class="portfolio-section__description">I do not yet have formally published papers. Selected notes will appear here when they are ready to share.</p>
+    </div>
+  </section>
+
+  <section class="portfolio-section" id="experience" aria-labelledby="experience-heading">
+    <div class="portfolio-section__heading">
+      <p class="portfolio-eyebrow">04 / WHAT I'VE DONE</p>
+      <h2 id="experience-heading">Experience &amp; Recognition</h2>
+    </div>
+    <div class="portfolio-experience-list">
+      <article class="portfolio-experience-item">
+        <time>2026—2027</time>
+        <div>
+          <h3>Minister, Clubs &amp; Activities Department</h3>
+          <p>Student Union, Chengdu Foreign Language School · Responsible for club operations in the 2026–2027 student union. In this role I led the building of Club Archive for club promotion, activity showcases, and announcements; official deployment is still in progress.</p>
+        </div>
+      </article>
+      <article class="portfolio-experience-item">
+        <time>2026</time>
+        <div>
+          <h3>World Traditional Games Week</h3>
+          <p>Chengdu Foreign Language School · Part of the 2026 multicultural month (26–30 October). The Clubs &amp; Activities Department supported scene setup, on-site coordination, and explaining game rules.</p>
+        </div>
+      </article>
+      <article class="portfolio-experience-item">
+        <time>2026—2027</time>
+        <div>
+          <h3>CTB Senior innovation project</h3>
+          <p>China Thinks Big (CTB 全球青年研究创新论坛), 2026–2027 season · Team project, in progress. Not an award or a completed publication.</p>
+        </div>
+      </article>
+      <article class="portfolio-experience-item">
+        <time>2026—2027</time>
+        <div>
+          <h3>NFL Big Data Bowl 2027</h3>
+          <p>Kaggle · Team participation, in progress. Findings will be shared only when they are ready to be public.</p>
+        </div>
+      </article>
+      <article class="portfolio-experience-item">
+        <time>Grade 7—8</time>
+        <div>
+          <h3>Quarter marathon</h3>
+          <p>Beijing · I completed a quarter marathon, about 10 kilometers, in 7th grade and again in 8th grade, finishing in 47 minutes and then 46 minutes.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="portfolio-section" id="journey" aria-labelledby="journey-heading">
+    <div class="portfolio-section__heading">
+      <p class="portfolio-eyebrow">05 / THE ONGOING STORY</p>
+      <h2 id="journey-heading">Journey</h2>
+      <p class="portfolio-section__description">A few milestones along the way. This high-school chapter in Chengdu is only just beginning.</p>
+    </div>
+    <div class="portfolio-timeline">
+      <article>
+        <time>2026</time>
+        <div>
+          <h3>A new city, and a new set of questions</h3>
+          <p>I moved from Beijing to Chengdu for high school, started the AP program, and began documenting what I learn in a personal knowledge wiki. I also started building Club Archive and two team projects: Logios, a CTB innovation project, and Kaggle's NFL Big Data Bowl 2027.</p>
+        </div>
+      </article>
+      <article>
+        <time>Earlier</time>
+        <div>
+          <h3>Growing up in Beijing</h3>
+          <p>I completed elementary and middle school in Beijing. In 7th and 8th grade I also trained for and finished a quarter marathon twice, improving from 47 minutes to 46.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="portfolio-contact" id="contact" aria-labelledby="contact-heading">
+    <p class="portfolio-eyebrow">06 / SAY HELLO</p>
+    <h2 id="contact-heading">Good ideas start with a conversation.</h2>
+    <p>If you would like to exchange ideas or talk about a project, you can email me or find me on GitHub.</p>
+    <div class="portfolio-social-links">
+      <a href="mailto:sh1kkaku.alexander@gmail.com">sh1kkaku.alexander@gmail.com</a>
+      <a href="https://github.com/AlexanderwangAP">GitHub ↗</a>
+    </div>
+  </section>
+
 </div>
-</div>
-
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
-
-# 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-
-# 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
-
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.

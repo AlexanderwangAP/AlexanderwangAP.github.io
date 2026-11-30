@@ -25,3 +25,6 @@ group :jekyll_plugins do
   gem 'jekyll-sitemap'
   gem 'hawkins'
 end
+
+# webrick is no longer a default gem in Ruby 3+; required by `jekyll serve`
+gem "webrick"
