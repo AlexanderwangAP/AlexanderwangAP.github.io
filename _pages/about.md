@@ -37,7 +37,7 @@ classes: wide
       <h2 id="about-heading">A little about me</h2>
     </div>
     <div class="portfolio-about__body">
-      <p class="portfolio-lede">I'm a student interested in the intersection of <strong>AI, data, and systems that help people work together</strong>, with a longer-term interest in quantitative finance and computer science.</p>
+      <p class="portfolio-lede">I got interested in the intersection of <strong>AI, data, and the systems that help people work together</strong>. I came to it through credit risk. When a model decides who gets a loan, the math and the person are in the same place. The person never sees the math. Longer term I want to study quantitative finance and computer science — AI is only useful there if it can survive a market that doesn’t care how elegant the model is.</p>
       <p>I'm from Beijing and completed elementary and middle school there. I came to Chengdu for high school after my father was transferred here for work, and I'm now a 10th-grade student in the AP program at Chengdu Foreign Language School (成都外国语学校). This year I'm taking AP Precalculus, Microeconomics, Physics 1, and Computer Science A, along with TOEFL preparation courses.</p>
       <p>As minister of the Student Union's Clubs &amp; Activities Department for 2026–2027, I care about how a campus organization actually runs—not just how it looks on a poster. That work led me to build Club Archive, the clubs section of our student union site, where we introduce clubs, showcase their activities, and share announcements. The same questions about clarity and structure also show up in my team projects in education and sports data. I hope to study in the United States, exploring both quantitative finance and computer science.</p>
       <div class="portfolio-focus-grid">
@@ -48,8 +48,8 @@ classes: wide
         </article>
         <article>
           <span class="portfolio-card__eyebrow">CURRENTLY BUILDING</span>
-          <h3>School systems, and clearer questions</h3>
-          <p>I built Club Archive for my school's clubs and am waiting on official deployment. With teammates, I am also developing Logios, a CTB project that helps turn a vague question into one that is clearer and easier to examine. I maintain a personal knowledge wiki along the way.</p>
+          <h3>Principcia</h3>
+          <p>I lead the team building Principcia: every AI agent gets its own credential, and there is a price when it gets something wrong.</p>
         </article>
       </div>
     </div>
@@ -63,7 +63,7 @@ classes: wide
       <div class="portfolio-ai-panel__copy">
         <p class="portfolio-eyebrow">INTEREST · AI</p>
         <h2 id="ai-heading">An interest in AI</h2>
-        <p>I use data and AI to turn unclear questions into something a team can actually examine. That curiosity runs through the school tools and team projects below. I'm a student exploring this direction, not a researcher presenting formal results.</p>
+        <p>The market doesn’t much care who gets hurt, either. That question runs through the work below. I'm a student exploring this direction, not a researcher presenting formal results.</p>
       </div>
     </div>
   </section>
@@ -98,12 +98,22 @@ classes: wide
     <div class="portfolio-section__heading">
       <p class="portfolio-eyebrow">02 / SELECTED WORK</p>
       <h2 id="projects-heading">Projects</h2>
-      <p class="portfolio-section__description">A selection of tools I've built for my school community, and projects that use data and AI to turn unclear questions into something a team can actually examine.</p>
+      <p class="portfolio-section__description">Principcia is what I’m working on now, alongside tools for my school community and other team projects still in progress.</p>
     </div>
     <div class="portfolio-card-grid">
 
       <article class="portfolio-project-card">
-        <div class="portfolio-project-card__art portfolio-art--sand"><span>01</span><b>BUILD</b></div>
+        <div class="portfolio-project-card__art portfolio-art--ink"><span>01</span><b>BUILD</b></div>
+        <div class="portfolio-project-card__body">
+          <p class="portfolio-card__eyebrow">IN PROGRESS</p>
+          <h3>Principcia</h3>
+          <p>The market doesn’t much care who gets hurt, either. That is what I’m working on now. I lead the team building Principcia: every AI agent gets its own credential, and there is a price when it gets something wrong.</p>
+          <div class="portfolio-card__meta"><span>Team lead</span></div>
+        </div>
+      </article>
+
+      <article class="portfolio-project-card">
+        <div class="portfolio-project-card__art portfolio-art--sand"><span>02</span><b>BUILD</b></div>
         <div class="portfolio-project-card__body">
           <p class="portfolio-card__eyebrow">SCHOOL SYSTEMS · 2026</p>
           <h3>Club Archive</h3>
@@ -113,7 +123,7 @@ classes: wide
       </article>
 
       <article class="portfolio-project-card">
-        <div class="portfolio-project-card__art portfolio-art--blue"><span>02</span><b>BUILD</b></div>
+        <div class="portfolio-project-card__art portfolio-art--blue"><span>03</span><b>BUILD</b></div>
         <div class="portfolio-project-card__body">
           <p class="portfolio-card__eyebrow">CTB INNOVATION PROJECT · 2026–2027 · IN PROGRESS</p>
           <h3>Logios</h3>
@@ -123,7 +133,7 @@ classes: wide
       </article>
 
       <article class="portfolio-project-card">
-        <div class="portfolio-project-card__art portfolio-art--lilac"><span>03</span><b>RESEARCH</b></div>
+        <div class="portfolio-project-card__art portfolio-art--lilac"><span>04</span><b>RESEARCH</b></div>
         <div class="portfolio-project-card__body">
           <p class="portfolio-card__eyebrow">KAGGLE COMPETITION · 2026–2027 · IN PROGRESS</p>
           <h3>NFL Big Data Bowl 2027</h3>
