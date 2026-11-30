@@ -12,7 +12,7 @@ classes: wide
     <div class="portfolio-hero__copy">
       <h1 id="portfolio-title">Hi, I'm <span>Alexander</span>.</h1>
       <p class="portfolio-role">Student <span>·</span> Builder <span>·</span> Organizer</p>
-      <p class="portfolio-intro">I'm a 10th-grade AP student at Chengdu Foreign Language School. I grew up in Beijing and moved to Chengdu for high school when my family relocated. I build tools for my school community, and I work on projects that use data and AI to turn unclear questions into something a team can actually examine.</p>
+      <p class="portfolio-intro">I'm a 10th-grade AP student at Chengdu Foreign Language School. I grew up in Beijing and moved to Chengdu for high school when my dad's company allowed him to work in this city.</p>
       <div class="portfolio-actions">
         <a class="portfolio-button portfolio-button--primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
       </div>
@@ -98,7 +98,7 @@ classes: wide
     <div class="portfolio-section__heading">
       <p class="portfolio-eyebrow">02 / SELECTED WORK</p>
       <h2 id="projects-heading">Projects</h2>
-      <p class="portfolio-section__description">A selection of things I have built or am currently working on with teammates.</p>
+      <p class="portfolio-section__description">A selection of tools I've built for my school community, and projects that use data and AI to turn unclear questions into something a team can actually examine.</p>
     </div>
     <div class="portfolio-card-grid">
 
