@@ -49,7 +49,7 @@ classes: wide
         <article>
           <span class="portfolio-card__eyebrow">CURRENTLY BUILDING</span>
           <h3>Principcia</h3>
-          <p>I lead the team building Principcia: every AI agent gets its own credential, and there is a price when it gets something wrong.</p>
+          <p>I lead the team building Principcia, a CTB 2026–2027 project: giving every AI agent an attributable identity, a clear accountable party, and a verifiable way to assess its safety. What is public today is the direction and a call for teammates, not a shipped product.</p>
         </article>
       </div>
     </div>
@@ -105,10 +105,11 @@ classes: wide
       <article class="portfolio-project-card">
         <div class="portfolio-project-card__art portfolio-art--ink"><span>01</span><b>BUILD</b></div>
         <div class="portfolio-project-card__body">
-          <p class="portfolio-card__eyebrow">IN PROGRESS</p>
+          <p class="portfolio-card__eyebrow">CTB 2026–2027 · IN PROGRESS</p>
           <h3>Principcia</h3>
-          <p>The market doesn’t much care who gets hurt, either. That is what I’m working on now. I lead the team building Principcia: every AI agent gets its own credential, and there is a price when it gets something wrong.</p>
-          <div class="portfolio-card__meta"><span>Team lead</span></div>
+          <p>I lead the team building Principcia, a CTB 2026–2027 project. We want to give every AI agent an attributable identity, make clear who is accountable for it, and assess its safety in a way that can be checked. The plan is a platform that issues a globally unique credential for each agent—marking identity, permission boundaries, the accountable party, and a living record—and lets people find agents and take on tasks with a safety score as the main filter. I'm responsible for the UI and user experience; <a href="https://oasiscompany.org/people/ceaserzhao">Ceaser</a> leads the backend. This is ongoing work: the public pages describe the direction and a call for teammates, not a product already in use.</p>
+          <p><a href="https://principcia.pages.dev/">Public page ↗</a> · <a href="https://principcia.pages.dev/ctb-brief">CTB brief ↗</a></p>
+          <div class="portfolio-card__meta"><span>Team lead</span><span>UI and experience</span></div>
         </div>
       </article>
 
@@ -176,8 +177,8 @@ classes: wide
       <article class="portfolio-experience-item">
         <time>2026—2027</time>
         <div>
-          <h3>CTB Senior innovation project</h3>
-          <p>China Thinks Big (CTB 全球青年研究创新论坛), 2026–2027 season · Team project, in progress. Not an award or a completed publication.</p>
+          <h3>Team lead, Principcia</h3>
+          <p>China Thinks Big (CTB 全球青年研究创新论坛), 2026–2027 season. I lead the team building Principcia, a project on attributable identity and verifiable safety for AI agents. I also work on the UI and user experience. This is work in progress, not a shipped product or an award.</p>
         </div>
       </article>
       <article class="portfolio-experience-item">
@@ -208,7 +209,7 @@ classes: wide
         <time>2026</time>
         <div>
           <h3>A new city, and a new set of questions</h3>
-          <p>I moved from Beijing to Chengdu for high school, started the AP program, and began documenting what I learn in a personal knowledge wiki. I also started building Club Archive and two team projects: Logios, a CTB innovation project, and Kaggle's NFL Big Data Bowl 2027.</p>
+          <p>I moved from Beijing to Chengdu for high school, started the AP program, and began documenting what I learn in a personal knowledge wiki. I also started building Club Archive, began leading the CTB 2026–2027 project Principcia, and worked with teammates on Logios and Kaggle's NFL Big Data Bowl 2027.</p>
         </div>
       </article>
       <article>
