@@ -49,7 +49,7 @@ classes: wide
         <article>
           <span class="portfolio-card__eyebrow">CURRENTLY BUILDING</span>
           <h3>Principcia</h3>
-          <p>I lead the team building Principcia, a CTB 2026–2027 project: giving every AI agent an attributable identity, a clear accountable party, and a verifiable way to assess its safety. What is public today is the direction and a call for teammates, not a shipped product.</p>
+          <p>I lead the team building Principcia, a CTB 2026–2027 project: to assign each agent an attributable identity, identify the responsible party associated with it, and constrain and evaluate its safety through verifiable methods. What is currently public is a statement of direction and a recruitment notice, not a product already in operation.</p>
         </article>
       </div>
     </div>
@@ -107,8 +107,8 @@ classes: wide
         <div class="portfolio-project-card__body">
           <p class="portfolio-card__eyebrow">CTB 2026–2027 · IN PROGRESS</p>
           <h3>Principcia</h3>
-          <p>I lead the team building Principcia, a CTB 2026–2027 project. We want to give every AI agent an attributable identity, make clear who is accountable for it, and assess its safety in a way that can be checked. The plan is a platform that issues a globally unique credential for each agent—marking identity, permission boundaries, the accountable party, and a living record—and lets people find agents and take on tasks with a safety score as the main filter. I'm responsible for the UI and user experience; <a href="https://oasiscompany.org/people/ceaserzhao">Ceaser</a> leads the backend. This is ongoing work: the public pages describe the direction and a call for teammates, not a product already in use.</p>
-          <p><a href="https://principcia.pages.dev/">Public page ↗</a> · <a href="https://principcia.pages.dev/ctb-brief">CTB brief ↗</a></p>
+          <p>I lead the team building Principcia, a CTB 2026–2027 project. The work is to give each agent an attributable identity, identify the responsible party associated with it, and constrain and evaluate its safety in a verifiable manner. Principcia is intended to be a platform that assigns every agent a globally unique credential, used to mark identity, permission boundaries, the associated responsible party, and a dynamic record. Users will be able to find agents and accept tasks on the platform, with a safety score as the primary selection criterion. I am responsible for the UI and user experience; <a href="https://oasiscompany.org/people/ceaserzhao">Ceaser</a> leads the backend. The work is in progress. The public pages present this direction and a recruitment notice, not a product already in operation.</p>
+          <p><a href="https://principcia.pages.dev/">Project page ↗</a> · <a href="https://principcia.pages.dev/ctb-brief">CTB brief ↗</a></p>
           <div class="portfolio-card__meta"><span>Team lead</span><span>UI and experience</span></div>
         </div>
       </article>
@@ -178,7 +178,7 @@ classes: wide
         <time>2026—2027</time>
         <div>
           <h3>Team lead, Principcia</h3>
-          <p>China Thinks Big (CTB 全球青年研究创新论坛), 2026–2027 season. I lead the team building Principcia, a project on attributable identity and verifiable safety for AI agents. I also work on the UI and user experience. This is work in progress, not a shipped product or an award.</p>
+          <p>China Thinks Big (CTB 全球青年研究创新论坛), 2026–2027 season. I lead the team building Principcia, a project on attributable identity, associated responsible parties, and the verifiable constraint and evaluation of agent safety. I also work on the UI and user experience. The work is in progress; it is not a product already in operation, nor an award.</p>
         </div>
       </article>
       <article class="portfolio-experience-item">
