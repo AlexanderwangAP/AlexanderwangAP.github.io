@@ -157,6 +157,7 @@ classes: wide
           <p class="portfolio-card__eyebrow">SCHOOL SYSTEMS · 2026</p>
           <h3>Club Archive</h3>
           <p>Club Archive is the clubs section of our student union website. It introduces each club, showcases activities, and publishes announcements, while also helping the Clubs &amp; Activities Department keep internal records and assessments in one place, with role-based access so private records stay off the public pages. I designed and built the system; official deployment to the school's cloud server is still in progress.</p>
+          <p><a href="https://cranial-armed-muskiness.ngrok-free.dev/p">Formal site ↗</a> · <a href="https://alexanderwangap.github.io/moonwalk/moon/">Moonwalk ↗</a></p>
           <div class="portfolio-card__meta"><span>School operations</span><span>Lead builder</span></div>
         </div>
       </article>
@@ -177,6 +178,7 @@ classes: wide
           <p class="portfolio-card__eyebrow">KAGGLE COMPETITION · 2026–2027 · IN PROGRESS</p>
           <h3>NFL Big Data Bowl 2027</h3>
           <p>With teammates, I am participating in Kaggle's NFL Big Data Bowl 2027, analyzing player tracking data. The work is in progress and the official writeup is still being prepared, so I am not posting methods or results here yet. I will share a public summary after the team is ready to do so.</p>
+          <p><a href="https://www.kaggle.com/competitions/nfl-big-data-bowl-2027">Kaggle ↗</a></p>
           <div class="portfolio-card__meta"><span>Sports data</span><span>Team member</span></div>
         </div>
       </article>
