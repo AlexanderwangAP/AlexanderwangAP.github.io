@@ -94,6 +94,44 @@ classes: wide
 })();
 </script>
 
+<script>
+(function () {
+  function currentFullscreenElement() {
+    return document.fullscreenElement || document.webkitFullscreenElement || null;
+  }
+
+  function settle(result) {
+    if (result && typeof result.catch === "function") {
+      result.catch(function () {});
+    }
+  }
+
+  document.addEventListener("keydown", function (event) {
+    try {
+      if (event.key !== "f" && event.key !== "F") return;
+      if (event.repeat) return;
+      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+
+      var target = event.target;
+      if (target && target.nodeType === 1) {
+        var tag = (target.tagName || "").toLowerCase();
+        if (tag === "input" || tag === "textarea" || tag === "select" || target.isContentEditable) return;
+        if (target.closest && target.closest('[contenteditable=""], [contenteditable="true"]')) return;
+      }
+
+      if (currentFullscreenElement()) {
+        var exit = document.exitFullscreen || document.webkitExitFullscreen;
+        if (exit) settle(exit.call(document));
+      } else {
+        var root = document.documentElement;
+        var request = root.requestFullscreen || root.webkitRequestFullscreen;
+        if (request) settle(request.call(root));
+      }
+    } catch (err) {}
+  });
+})();
+</script>
+
   <section class="portfolio-section" id="projects" aria-labelledby="projects-heading">
     <div class="portfolio-section__heading">
       <p class="portfolio-eyebrow">02 / SELECTED WORK</p>
