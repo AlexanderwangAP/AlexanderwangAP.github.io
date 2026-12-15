@@ -157,7 +157,7 @@ classes: wide
           <p class="portfolio-card__eyebrow">SCHOOL SYSTEMS · 2026</p>
           <h3>Club Archive</h3>
           <p>Club Archive is the clubs section of our student union website. It introduces each club, showcases activities, and publishes announcements, while also helping the Clubs &amp; Activities Department keep internal records and assessments in one place, with role-based access so private records stay off the public pages. I designed and built the system; official deployment to the school's cloud server is still in progress.</p>
-          <p><a href="https://cranial-armed-muskiness.ngrok-free.dev/p">Formal site ↗</a> · <a href="https://alexanderwangap.github.io/moonwalk/moon/">Moonwalk ↗</a></p>
+          <p><a href="https://37n0mquppddaxjkipeg.traesite.cn/">Formal site ↗</a> · <a href="https://alexanderwangap.github.io/moonwalk/moon/">Moonwalk ↗</a></p>
           <div class="portfolio-card__meta"><span>School operations</span><span>Lead builder</span></div>
         </div>
       </article>
