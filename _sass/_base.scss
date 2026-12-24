@@ -312,11 +312,11 @@ nav {
   }
 }
 
-/*
-   Global animation transition
+/* ==========================================================================
+   Global animation transition (scoped to interactive controls only)
    ========================================================================== */
 
-b, i, strong, em, blockquote, p, q, span, figure, img, h1, h2, header, input, a, tr, td, form button, input[type="submit"], .btn, .highlight, .archive__item-teaser {
-  -webkit-transition: $global-transition;
-  transition: $global-transition;
+a, button, input[type="submit"], .btn {
+  -webkit-transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+  transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
 }
