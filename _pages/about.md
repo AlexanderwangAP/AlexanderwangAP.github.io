@@ -54,7 +54,7 @@ classes: wide
         <article>
           <span class="portfolio-card__eyebrow">Currently building</span>
           <h3>Principcia</h3>
-          <p>A CTB 2026–2027 project focused on anchoring identity, pricing risk, sandboxing execution, and verifying gains before delegating work to AI agents. Still in active development.</p>
+          <p>I lead Principcia, a CTB 2026–2027 project—your security partner for ambitious goals. Designed around globally unique W3C credentials, comparable safety scores, and controlled sandbox execution boundaries for AI agents. Still in development.</p>
         </article>
       </div>
     </div>
@@ -122,7 +122,7 @@ classes: wide
             <span class="portfolio-badge portfolio-badge--progress">In progress</span>
           </div>
           <h3>Principcia</h3>
-          <p class="portfolio-project-card__summary">I lead the team building Principcia: know it, filter it, then hand over the work. Designed in three layers—a globally unique credential for every agent, a comparable safety score, and an execution boundary defining what an agent may read, write, and call. I handle frontend development (UI/UX) and project management; <a href="https://oasiscompany.org/people/ceaserzhao" target="_blank" rel="noopener noreferrer">Ceaser</a> leads backend architecture and Tobby handles cloud deployment and data management. Product is still in development.</p>
+          <p class="portfolio-project-card__summary">I lead the team building Principcia. Know it. Filter it. Hand over the work. Designed in three layers—a globally unique W3C credential carrying identity, permission boundary, and an auditable record; a comparable safety score as the first filter; and a controlled sandbox execution boundary fixing what an agent may read, write, and call. I handle frontend development (UI/UX) and project management; <a href="https://oasiscompany.org/people/ceaserzhao" target="_blank" rel="noopener noreferrer">Ceaser</a> leads backend architecture and Tobby handles cloud deployment and data management. The product is still in development.</p>
           <div class="portfolio-project-card__footer">
             <p class="portfolio-project-card__links">
               <a href="https://principcia.pages.dev/en/" target="_blank" rel="noopener noreferrer">Project page ↗</a>
@@ -334,7 +334,7 @@ classes: wide
         <time>2026–2027</time>
         <div>
           <h3>Team Lead, Principcia</h3>
-          <p>China Thinks Big (CTB 全球青年研究创新论坛) · Leading product UI/UX and project management for a three-layer AI agent safety platform. Ongoing project; not an award.</p>
+          <p>China Thinks Big (CTB 全球青年研究创新论坛) · Leading product UI/UX and project management for an AI agent safety platform built around W3C credentials, comparable safety scores, and sandbox execution boundaries. Still in development; not an award.</p>
         </div>
         <span class="portfolio-kind">Build</span>
       </article>
